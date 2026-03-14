@@ -1,0 +1,66 @@
+# depslib dependency file v1.0
+1773511664 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\main.cpp
+	<iostream>
+	<Battle.h>
+	<Character.h>
+	"AttackAbility.h"
+	"SupportAbility.h"
+
+1773510223 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\ability.cpp
+	"Ability.h"
+
+1773509138 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\ability.h
+	<string>
+
+1773511823 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\character.cpp
+	"Character.h"
+	<string>
+
+1773511870 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\character.h
+	<Ability.h>
+	<string>
+	<vector>
+
+1773497054 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\team.cpp
+	"Team.h"
+
+1773500086 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\team.h
+	<Character.h>
+
+1773509340 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\attackability.cpp
+	"AttackAbility.h"
+	<iostream>
+	"Character.h"
+
+1773509001 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\attackability.h
+	<Ability.h>
+
+1773500196 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\healability.cpp
+	"HealAbility.h"
+
+1773500318 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\defensiveability.cpp
+	"DefensiveAbility.h"
+
+1773502037 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\defensiveability.h
+	<Ability.h>
+
+1773500447 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\game.cpp
+	"Game.h"
+
+1773500725 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\game.h
+
+1773510904 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\battle.cpp
+	"Battle.h"
+	<iostream>
+
+1773510905 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\battle.h
+	<Team.h>
+	<Character.h>
+
+1773509356 source:c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\src\supportability.cpp
+	"SupportAbility.h"
+	"Character.h"
+
+1773509001 c:\users\florian\documents\prozeduralesprachen\semester2\einheit2\fightclub\include\supportability.h
+	<Ability.h>
+
